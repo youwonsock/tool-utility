@@ -25,9 +25,9 @@
 
 별도 초기 FFV1 합성 자료를 정확히 영상 끝까지 추출한 시도에서는 요청한 7개와 실제 6개 셀이 달랐습니다. producer의 EOF 처리 원인은 이 제품의 수정 범위에 포함하지 않았습니다. 최종 호환성 증거는 위의 8프레임/0~7초 범위이며, 이 제품은 시간 정보로 유효 셀 수를 추측하지 않습니다.
 
-## XP Hero 연결 검증
+## 실제 게임 프로젝트 연결 검증
 
-실제 XP Hero의 Unity 2023.2.20f1 Editor에 연결한 Unity MCP로, 별도의 호출자 코드를 통해 neutral EditPlan을 적용했습니다. Unity 호출자 코드는 제품 코어에 포함하지 않았습니다.
+실제 게임 프로젝트의 Unity 2023.2.20f1 Editor에 연결한 Unity MCP로, 별도의 호출자 코드를 통해 neutral EditPlan을 적용했습니다. Unity 호출자 코드는 제품 코어에 포함하지 않았습니다.
 
 1. 바탕화면의 별도 검증 씬에서 2개 run, 3개 segment, 7개 point를 생성하고 18개 작업의 receipt와 실제 snapshot을 검증했습니다.
 2. root 위치 (12,3,-7), Y 회전 30도, scale 2에서 root-frame 좌표를 적용했습니다.
@@ -55,7 +55,7 @@ Windows x64 런타임 2,426개 파일, Mac ARM64 런타임 2,092개 파일의 ma
 
 ## 재현과 남은 검사
 
-README의 테스트·schema·audit 명령과 `tools/verify_portable.py --output <새 외부 폴더>`로 재현합니다. 검증 스크립트는 기존 결과 폴더를 덮어쓰지 않습니다. 이번 결과의 요약 JSON은 [evidence/2026-10-23](evidence/2026-10-23)에 보관하며, 기계별 절대 경로만 치환했습니다.
+README의 테스트·schema·audit 명령과 `tools/verify_portable.py --output <새 외부 폴더>`로 재현합니다. 검증 스크립트는 기존 결과 폴더를 덮어쓰지 않습니다. 이번 결과의 요약 JSON은 [evidence/2026-10-23](evidence/2026-10-23)에 보관하며, 기계별 절대 경로와 프로젝트 이름만 자리표시자로 바꿨습니다.
 
 - Windows에서 실제 portable job을 실행하고 네이티브 동작 결과를 남깁니다.
 - 사용자의 실제 참고 영상/격자로 관측값의 회전·상대 높이·행동 해석 품질을 별도로 평가합니다.
