@@ -57,7 +57,7 @@ Windows x64 런타임 2,426개 파일, Mac ARM64 런타임 2,092개 파일의 ma
 
 ## 재현과 남은 검사
 
-README의 테스트·schema·audit 명령과 `tools/verify_portable.py --output <새 외부 폴더>`로 재현합니다. 검증 스크립트는 기존 결과 폴더를 덮어쓰지 않습니다. 이번 결과의 요약 JSON은 [evidence/2026-10-23](evidence/2026-10-23)에 보관하며, 기계별 절대 경로와 프로젝트 이름만 자리표시자로 바꿨습니다.
+README의 테스트·schema·audit 명령과 `tools/verify_portable.py --output <새 외부 폴더>`로 재현합니다. 검증 스크립트는 기존 결과 폴더를 덮어쓰지 않습니다. 이번 결과의 요약 JSON은 [evidence/2026-10-23](evidence/2026-10-23)에 보관하며, 기계별 절대 경로와 회사·프로젝트 이름만 자리표시자로 바꿨습니다.
 
 - Windows에서 실제 portable job을 실행하고 네이티브 동작 결과를 남깁니다.
 - 사용자의 실제 참고 영상/격자로 관측값의 회전·상대 높이·행동 해석 품질을 별도로 평가합니다.

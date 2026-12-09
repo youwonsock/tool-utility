@@ -23,7 +23,7 @@
       "completed": true
     }
   ],
-  "originalScene": "Assets/Supercent/<game>/Scenes/Current/Current.unity",
+  "originalScene": "Assets/<company>/<game>/Scenes/Current/Current.unity",
   "originalDirty": true,
   "ready": true,
   "importedValidationScene": "Assets/__PathAnalysisValidation_20261023_aGwokr/Validation.unity",

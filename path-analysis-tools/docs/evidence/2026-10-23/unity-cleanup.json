@@ -1,5 +1,5 @@
 {
-  "active": "Assets/Supercent/<game>/Scenes/Current/Current.unity",
+  "active": "Assets/<company>/<game>/Scenes/Current/Current.unity",
   "dirty": true,
   "scenes": 1,
   "tempAssetExists": false
