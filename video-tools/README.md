@@ -13,7 +13,7 @@ git clone https://github.com/youwonsock/tool-utility.git
 - 지원 OS: Windows 10 이상 x64, macOS 15 이상 Apple Silicon(Rosetta 불필요). Intel Mac과 Linux는 지원하지 않습니다.
 - 저장소 전체를 받으므로 약 370MB를 씁니다. 도구 폴더는 통째로 보관하고 옮기세요.
 - 실행하면 콘솔 또는 Terminal 창이 함께 열립니다.
-- Mac에서 처음 실행할 때 보안 승인을 요구하면 시스템 설정 → 개인정보 보호 및 보안에서 승인합니다(내부용 ad-hoc 서명).
+- Mac에서 처음 실행할 때 보안 승인을 요구하면 시스템 설정 → 개인정보 보호 및 보안에서 승인합니다(Apple 공증을 받지 않은 ad-hoc 서명이기 때문입니다).
 
 | 구분 | 지원 형식 |
 | --- | --- |

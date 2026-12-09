@@ -1,6 +1,6 @@
 # tool-utility
 
-Unreal 플러그인·Unity Editor 도구와 따로 만든 작업 편의 도구 세 개를 모은 저장소입니다. 도구마다 자기 폴더만으로 독립해 쓰며, 저장소 루트에서 하는 공통 빌드나 설치는 없습니다.
+작업을 편하게 하려고 만든 독립 도구 세 개를 모은 저장소입니다. Unreal 플러그인은 [tool-unreal-plugin](https://github.com/youwonsock/tool-unreal-plugin), Unity Editor 도구는 [tool-unity-editor](https://github.com/youwonsock/tool-unity-editor)에 따로 있습니다. 도구마다 자기 폴더만으로 쓰며, 저장소 루트에서 하는 공통 빌드나 설치는 없습니다.
 
 | 도구 | 해결하는 문제 | 사용 방식 | 지원 OS | 문서 |
 | --- | --- | --- | --- | --- |
