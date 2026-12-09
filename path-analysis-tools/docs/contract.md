@@ -1,5 +1,7 @@
 # 버전 1 계약
 
+> 이 문서는 이 도구를 호출해 작업하는 AI 에이전트가 읽도록 쓴 문서입니다. 도구 소개와 실행 방법은 [README](../README.md)에 있습니다.
+
 정본은 `schema_catalog.py`이며 `tools/export_contracts.py`로 배포 스키마를 생성합니다. 알 수 없는 문서 형식·버전·필드, 중복 ID/JSON 키, NaN·Infinity를 거절합니다. 모든 파일 경로는 `--workspace` 내부이며 심볼릭 링크로 외부를 참조할 수 없습니다.
 
 ## 이미지

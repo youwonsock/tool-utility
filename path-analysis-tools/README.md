@@ -2,7 +2,14 @@
 
 > **개발 중입니다.** 실제 영상 기반 품질 평가와 게임 내 동작 검증이 끝나지 않았으며, 기능과 입출력 형식이 바뀔 수 있습니다.
 
-격자 이미지에서 에이전트가 읽은 상대 3D 관측값을 정리하고, 씬 편집 계획을 계산하는 독립 도구입니다. **이미지의 의미 해석과 실제 Unity MCP 호출은 호출한 에이전트가 담당**합니다. 도구는 모델 서버·Unity·AI 호스트에 연결하지 않습니다.
+참고 영상에서 뽑은 격자 이미지를 AI 에이전트가 보고 추정한 대상의 이동을, 게임 씬에 넣을 제어점 경로와 씬 편집 계획으로 바꾸는 CLI·MCP 도구입니다. 격자 이미지로는 [Video Tools](../video-tools/README.md)의 추출 결과를 씁니다.
+
+| 구분 | 내용 |
+| --- | --- |
+| 입력 | 격자 PNG/JPG와 열·행·유효 셀 정보, 에이전트가 프레임을 보고 적은 상대 XYZ 관측값(`ObservationSet`), 에이전트가 엔진 도구로 읽어 온 현재 씬 상태(`SceneSnapshot`), 에이전트가 씬에 적용하며 남긴 기록(`ApplyLog`) |
+| 출력 | 셀 좌표와 원본 해시를 담은 `SheetManifest`, 셀 하나를 잘라 낸 PNG, 간소화한 상대 3D 경로(`PathPlan`), 위·옆에서 본 경로 미리보기 PNG, 씬에 적용할 작업 목록(`EditPlan`), 적용 기록을 다시 읽은 씬과 대조한 검증 결과 |
+
+**이미지를 보고 이동을 해석하는 일과 Unity 같은 엔진을 실제로 조작하는 일은 이 도구를 호출한 에이전트가 맡습니다.** 도구는 그 사이의 계산과 검사만 하며, 모델 서버·Unity·AI 호스트에 연결하지 않습니다.
 
 ## 바로 실행
 
@@ -42,7 +49,7 @@ Windows에서는 동일 인수를 `run.bat`와 `run_mcp.bat`에 전달합니다.
 
 CLI는 `--input`을 생략하면 stdin에서 같은 JSON 요청을 읽습니다. MCP의 각 도구는 같은 요청을 `{"request": {...}}`로 받습니다. 문서 인수는 JSON 객체 또는 workspace 안의 JSON 경로입니다. `output`은 결과 문서를 원자적으로 저장하며, 이미지 CLI에서는 필수입니다. 미리보기 이미지와 프레임 출력은 `.png`를 사용합니다. 에이전트별 플러그인이나 프로젝트 전용 스킬은 필수 조건이 아닙니다.
 
-정확한 필드와 적용 규칙은 [계약](docs/contract.md), [호스트 중립 작업 절차](docs/workflow.md), [현재 TransformPath 통합 예제](docs/unity-transformpath.md), [검증 상태](docs/verification.md)를 참고하세요. 배포 JSON Schema는 `src/path_analysis_tools/schemas`에 있습니다.
+정확한 필드와 적용 규칙은 [계약](docs/contract.md), [호스트 중립 작업 절차](docs/workflow.md), [현재 TransformPath 통합 예제](docs/unity-transformpath.md), [검증 상태](docs/verification.md)를 참고하세요. `docs`의 문서는 이 도구를 호출하는 에이전트가 읽도록 쓴 것입니다. 배포 JSON Schema는 `src/path_analysis_tools/schemas`에 있습니다.
 
 ## 개발과 배포 검증
 

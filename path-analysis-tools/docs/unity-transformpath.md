@@ -1,6 +1,8 @@
 # 현재 TransformPath 적용 예제
 
-이 문서는 호출 에이전트를 위한 매핑 안내입니다. 제품 코어는 Unity API나 MCP SDK를 가져오지 않으며, 각 Unity MCP의 메서드명은 에이전트가 실제 기능 조회로 결정합니다.
+> 이 문서는 이 도구를 호출해 작업하는 AI 에이전트가 읽도록 쓴 문서입니다. 도구 소개와 실행 방법은 [README](../README.md)에 있습니다.
+
+중립 계획을 Unity TransformPath에 적용할 때 쓰는 매핑 안내입니다. 제품 코어는 Unity API나 MCP SDK를 가져오지 않으며, 각 Unity MCP의 메서드명은 에이전트가 실제 기능 조회로 결정합니다.
 
 ## 매핑
 
