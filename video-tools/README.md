@@ -26,6 +26,11 @@ git clone https://github.com/youwonsock/tool-utility.git
 
 ## GUI
 
+<p align="center">
+  <img src="docs/images/gui-extract.png" alt="이미지 추출 탭: 동영상 파일, 처리 구간, 저장 폴더·파일명·형식을 정하고 아래에 예상 출력 크기가 표시되는 화면" width="48%">
+  <img src="docs/images/gui-edit.png" alt="영상 편집 탭: 편집 결과 저장 위치와 크롭 설정, 아래에 회전·배속·CRF 요약이 표시되는 화면" width="48%">
+</p>
+
 - **이미지 추출:** 시작·끝 시간과 추출 간격(초)을 정해 PNG/JPG 개별 이미지나 2 × 2·3 × 3 격자 이미지로 저장합니다. 크기, 원본 비율, 여백, 파일명, 덮어쓰기를 설정하고 미리보기로 확인합니다.
 - **영상 편집:** 구간 자르기, 크롭, 크기 조절, 회전, 반전, 배속, 음소거, CRF를 설정합니다.
 - 진행률을 보며 작업을 취소할 수 있습니다. 원본과 기존 출력은 기본적으로 덮어쓰지 않습니다.
